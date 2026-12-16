@@ -146,4 +146,4 @@ Una versión anterior, con el mismo mapa y el mismo plan pero sin las correccion
 ---
 
 [← Inicio](../){: .btn .mr-2 }
-[Práctica 2 →](../practica_2/README.md){: .btn .btn-primary }
+[Práctica 2 →](../practica_2/){: .btn .btn-primary }

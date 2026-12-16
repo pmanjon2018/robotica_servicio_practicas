@@ -18,8 +18,8 @@ Aquí documento el desarrollo, las memorias y las soluciones desarrolladas para 
 
 Navega directamente a la solución de cada práctica haciendo clic en los siguientes botones:
 
-[Ver Práctica 1: Aspiradora Localizada](practica_1/README.md){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Ver Práctica 2: Rescate de Personas con Drones](practica_2/README.md){: .btn .btn-purple .fs-5 .mb-4 .mb-md-0 }
+[Ver Práctica 1: Aspiradora Localizada](practica_1/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[Ver Práctica 2: Rescate de Personas con Drones](practica_2/){: .btn .btn-purple .fs-5 .mb-4 .mb-md-0 }
 
 ---
 
