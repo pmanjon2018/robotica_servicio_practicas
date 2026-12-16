@@ -2,6 +2,7 @@
 layout: default
 title: "P1 · Aspiradora localizada"
 nav_order: 2
+permalink: /practica_1/
 ---
 
 # 🧹 Práctica 1: Aspiradora localizada

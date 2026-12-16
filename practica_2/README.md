@@ -2,6 +2,7 @@
 layout: default
 title: "P2 · Rescate de personas"
 nav_order: 3
+permalink: /practica_2/
 ---
 
 # 🚁 Práctica 2: Rescate de personas en el mar
