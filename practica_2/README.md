@@ -146,4 +146,4 @@ El error medio es de 1,37 m y el máximo de 1,87 m, suficiente para que una lanc
 ---
 
 [← Práctica 1](../practica_1/){: .btn .mr-2 }
-[Práctica 3 →](../practica_3/){: .btn }
+[Práctica 3 →](../practica_3/){: .btn .btn-primary }
