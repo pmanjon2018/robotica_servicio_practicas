@@ -35,7 +35,7 @@ Aspiradora de gama alta que limpia una casa con un plan de cobertura BSA y un pi
 | **Limpieza real** | **84,41 %** al terminar el plan completo |
 | **Tiempo** | unos 30 minutos |
 
-<video src="../videos/p1_x10.mp4" controls width="100%"></video>
+<video src="../videos/p1/p1_x10.mp4" controls width="100%"></video>
 *Vídeo de la solución, grabado acelerado ×10.*
 
 ---

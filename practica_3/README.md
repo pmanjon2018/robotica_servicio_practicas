@@ -35,7 +35,7 @@ Coche con dinámica Ackermann que se alinea con la calle, busca un hueco entre l
 | **Hueco** | Línea de los aparcados con RANSAC y extremos del hueco en los parachoques, sin medias |
 | **Casos resueltos** | Entre dos coches, sin coche delante y sin coche detrás |
 
-<video src="../videos/p3_entre_dos_x2.mp4" controls width="100%"></video>
+<video src="../videos/p3/p3_entre_dos_x2.mp4" controls width="100%"></video>
 *Vídeo de la solución entre dos coches, acelerado ×2. Los otros dos casos están en Resultados.*
 
 ---

@@ -36,7 +36,7 @@ Dron que barre la zona de un accidente aéreo, detecta a los supervivientes con 
 | **Salidas** | 2: una vuelta a recargar a mitad de la misión |
 | **Error de posición** | 1,37 m de media respecto a la posición de referencia de cada persona |
 
-<video src="../videos/p2_x4.mp4" controls width="100%"></video>
+<video src="../videos/p2/p2_x4.mp4" controls width="100%"></video>
 *Vídeo de la solución, acelerado ×4.*
 
 ---
