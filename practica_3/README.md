@@ -132,3 +132,4 @@ El coche aparca en los tres casos del enunciado. En todos sale torcido o lejos d
 ---
 
 [← Práctica 2](../practica_2/){: .btn .mr-2 }
+[Práctica 4 →](../practica_4/){: .btn .btn-primary }
