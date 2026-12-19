@@ -135,3 +135,4 @@ En el modo c, la estantería 6 de la primera ejecución hizo una maniobra rara y
 ---
 
 [← Práctica 3](../practica_3/){: .btn .mr-2 }
+[Práctica 5 →](../practica_5/){: .btn .btn-primary }

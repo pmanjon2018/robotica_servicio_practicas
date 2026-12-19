@@ -21,7 +21,8 @@ Navega directamente a la solución de cada práctica haciendo clic en los siguie
 [Práctica 1: Aspiradora Localizada]({{ '/practica_1/' | relative_url }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Práctica 2: Rescate de Personas con Drones]({{ '/practica_2/' | relative_url }}){: .btn .btn-purple .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Práctica 3: Aparcamiento Automático]({{ '/practica_3/' | relative_url }}){: .btn .btn-green .fs-5 .mb-4 .mb-md-0 }
-[Práctica 4: Robot logístico que mueve estanterías]({{ '/practica_4/' | relative_url }}){: .btn .btn-green .fs-5 .mb-4 .mb-md-0 }
+[Práctica 4: Robot logístico que mueve estanterías]({{ '/practica_4/' | relative_url }}){: .btn .btn-red .fs-5 .mb-4 .mb-md-0 }
+[Práctica 5: Localización láser Montecarlo]({{ '/practica_5/' | relative_url }}){: .btn .btn-yellow .fs-5 .mb-4 .mb-md-0 }
 
 ---
 
