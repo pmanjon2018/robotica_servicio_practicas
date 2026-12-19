@@ -124,12 +124,12 @@ En el modo c, la estantería 6 de la primera ejecución hizo una maniobra rara y
 
 **Modo a (punto y obstáculos engordados):**
 
-<video src="../videos/p4_modo_a_x10.mp4" controls width="100%"></video>
+<video src="../videos/p4/p4_modo_a_x10.mp4" controls width="100%"></video>
 *Vídeo acelerado ×10.*
 
 **Modo b (huella real, vacío y cargado):**
 
-<video src="../videos/p4_modo_b_x10.mp4" controls width="100%"></video>
+<video src="../videos/p4/p4_modo_b_x10.mp4" controls width="100%"></video>
 *Vídeo acelerado ×10.*
 
 ---

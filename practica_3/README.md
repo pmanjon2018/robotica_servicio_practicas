@@ -121,12 +121,12 @@ El coche aparca en los tres casos del enunciado. En todos sale torcido o lejos d
 
 **Sin coche delante:**
 
-<video src="../videos/p3_sin_delante_x2.mp4" controls width="100%"></video>
+<video src="../videos/p3/p3_sin_delante_x2.mp4" controls width="100%"></video>
 *Vídeo acelerado ×2.*
 
 **Sin coche detrás:**
 
-<video src="../videos/p3_sin_detras_x2.mp4" controls width="100%"></video>
+<video src="../videos/p3/p3_sin_detras_x2.mp4" controls width="100%"></video>
 *Vídeo acelerado ×2.*
 
 ---
