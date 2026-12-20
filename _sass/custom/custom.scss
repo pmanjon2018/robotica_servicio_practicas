@@ -1,0 +1,10 @@
+// Colores extra para los botones del índice
+// (el tema solo trae btn-primary, btn-purple, btn-blue y btn-green)
+
+.btn-red {
+  @include btn-color($white, $red-200);
+}
+
+.btn-yellow {
+  @include btn-color($grey-dk-300, $yellow-200);
+}
