@@ -23,6 +23,7 @@ Navega directamente a la solución de cada práctica haciendo clic en los siguie
 [Práctica 3: Aparcamiento Automático]({{ '/practica_3/' | relative_url }}){: .btn .btn-green .fs-5 .mb-4 .mb-md-0 }
 [Práctica 4: Robot logístico que mueve estanterías]({{ '/practica_4/' | relative_url }}){: .btn .btn-red .fs-5 .mb-4 .mb-md-0 }
 [Práctica 5: Localización láser Montecarlo]({{ '/practica_5/' | relative_url }}){: .btn .btn-yellow .fs-5 .mb-4 .mb-md-0 }
+[Práctica 6: Conducción end-to-end con PilotNet]({{ '/practica_6/' | relative_url }}){: .btn .btn-orange .fs-5 .mb-4 .mb-md-0 }
 
 ---
 

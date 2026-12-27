@@ -8,3 +8,7 @@
 .btn-yellow {
   @include btn-color($grey-dk-300, $yellow-200);
 }
+
+.btn-orange {
+  @include btn-color($white, #e67e22);
+}

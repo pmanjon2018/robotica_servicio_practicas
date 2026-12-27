@@ -105,3 +105,4 @@ Para probar la recuperación secuestro el robot moviéndolo a mano en Gazebo a o
 ---
 
 [← Práctica 4](../practica_4/){: .btn .mr-2 }
+[Práctica 6 →](../practica_6/){: .btn .btn-primary }
