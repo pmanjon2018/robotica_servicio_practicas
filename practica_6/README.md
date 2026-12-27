@@ -78,7 +78,7 @@ De vez en cuando el coche recibe además un giro brusco breve, pero se guarda la
 | Nürburgring horario | 3.469 |
 | **Total** | **20.720** |
 
-Con el dataset oficial suman 70.720 muestras. Sacar las grabaciones del contenedor fue un problema: en el laboratorio no tengo permisos de docker y una vez se reinició el contenedor y perdí una grabación. Lo resolví con un script que, desde dentro de Unibotics, empaqueta las grabaciones en un solo fichero y las sube a Hugging Face, de donde las descarga Colab. Unibotics revisa el código con pylint antes de ejecutarlo y bloquea los imports de librerías que no están instaladas, así que la librería de Hugging Face se instala y se importa mientras se ejecuta.
+Con el dataset oficial suman 70.720 muestras. Sacar las grabaciones del contenedor fue un problema: en el laboratorio no tengo permisos de docker y una vez se reinició el contenedor y perdí una grabación. Para resolverlo pedí un script auxiliar, que no es mío, que desde dentro de Unibotics empaqueta las grabaciones en un solo fichero y las sube a Hugging Face, de donde las descarga Colab. Unibotics revisa el código con pylint antes de ejecutarlo y bloquea los imports de librerías que no están instaladas, así que la librería de Hugging Face se instala y se importa mientras se ejecuta.
 
 ---
 
@@ -91,7 +91,7 @@ La mayor parte del tiempo el coche va recto y w ≈ 0 domina el dataset; sin bal
 ![Histogramas](../images/p6/02_histogramas.png)
 *Figura 2. w antes y después de balancear, y v, donde se ven el experto oficial a 4 m/s y el mío de 4 a 7 m/s.*
 
-El aumentado de datos solo se aplica al entrenar. El espejo horizontal con w cambiada de signo equivale a recorrer el circuito en el otro sentido. Los cambios de brillo, contraste y tono imitan otra iluminación, y el desenfoque y el ruido, el movimiento y el sensor. El más importante es el desplazamiento lateral sintético del artículo de PilotNet: deformo la imagen como si el coche estuviera desplazado respecto a la línea, con una cizalla que deja fijo el horizonte porque las filas cercanas se mueven más que las lejanas, y corrijo la etiqueta en consecuencia: si la línea queda a la derecha, hay que girar a la derecha. Junto con las perturbaciones, esto es lo que enseña a la red a volver a la línea.
+El aumentado de datos solo se aplica al entrenar. El espejo horizontal con w cambiada de signo equivale a recorrer el circuito en el otro sentido. Los cambios de brillo, contraste y tono imitan otra iluminación, y el desenfoque y el ruido, el movimiento y el sensor. El más importante es el desplazamiento lateral sintético del artículo de PilotNet: deformo la imagen como si el coche estuviera desplazado respecto a la línea. Para ello muevo cada fila de la imagen hacia un lado, más cuanto más abajo está: el horizonte se queda quieto y el asfalto cercano es lo que más se desplaza, que es lo que vería la cámara si el coche se apartara de lado. Después corrijo la etiqueta en consecuencia: si la línea queda a la derecha, hay que girar a la derecha. Junto con las perturbaciones, esto es lo que enseña a la red a volver a la línea.
 
 ---
 
@@ -115,9 +115,9 @@ La red predice v y w normalizadas y el modelo exportado las devuelve ya en unida
 La pérdida es el error cuadrático medio de v y w normalizadas, con el doble de peso para w, que es lo que decide si se sigue la línea. Uso Adam con lr = 10⁻³, que se reduce a la mitad cuando la validación deja de mejorar, y paro el entrenamiento si no mejora en 8 épocas. Para validar reservo grabaciones enteras y no frames sueltos: los frames seguidos son casi iguales y, si los separara al azar, la validación tendría imágenes casi vistas y daría resultados demasiado optimistas. Quedan 55.720 muestras para entrenar y 15.000 para validar. Como Colab se desconecta, el dataset oficial lo guardo una vez en Drive como un solo fichero y lo recupero en unos minutos en vez de volver a descargarlo.
 
 ![Curvas de entrenamiento](../images/p6/03_curvas.png)
-*Figura 3. Error de entrenamiento y de validación por época; me quedo con la mejor, la 17.*
+*Figura 3. Error de entrenamiento y de validación por época, con la mejor época marcada.*
 
-El error de entrenamiento baja de forma continua. El de validación oscila, porque son pocos recorridos completos y ninguno visto; a partir de la época 15 la red empieza a memorizar y me quedo con la mejor época, la 17.
+El error de entrenamiento baja de forma continua. El de validación oscila, porque son pocos recorridos completos y ninguno visto, y después de la época 17 ya no mejora: la red empieza a memorizar y el entrenamiento se para 8 épocas después, en la 25.
 
 | | MAE | R² |
 |---|---|---|
